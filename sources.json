@@ -2,42 +2,18 @@
   "repo_name": "Custom CN Manga (Keiyoushi)",
   "repo_short_name": "CNM",
   "upstream_url": "https://github.com/keiyoushi/extensions/raw/repo/index.pb",
-  "note": "仅保留实测可用（2026-12-25）的日漫/国漫主力源与同人/18+源；删减或新增包名后重新运行 python build_repo.py 即可更新 index.pb。",
+  "note": "极简 7 源精选版（2026-12-25 实测筛选）：4 个暗黑/青年日漫与追更主力 + 3 个同人/18+ 顶流。",
   "categories": {
-    "日漫与国漫主力": [
-      { "pkg": "eu.kanade.tachiyomi.extension.zh.kaobeimanhua", "label": "拷贝漫画（Keiyoushi 版，与 TheNano 互为备用）" },
-      { "pkg": "eu.kanade.tachiyomi.extension.zh.komiic", "label": "Komiic（高画质繁中日漫）" },
-      { "pkg": "eu.kanade.tachiyomi.extension.zh.baozimanhua", "label": "包子漫画（国漫/日漫大站）" },
-      { "pkg": "eu.kanade.tachiyomi.extension.zh.baozimhorg", "label": "GoDa漫画（包子系高速镜像）" },
-      { "pkg": "eu.kanade.tachiyomi.extension.zh.dm5", "label": "动漫屋 DM5（老牌日漫/国漫）" },
-      { "pkg": "eu.kanade.tachiyomi.extension.zh.mangabz", "label": "Mangabz（日漫快更）" },
-      { "pkg": "eu.kanade.tachiyomi.extension.zh.manhuaren", "label": "漫画人（API 源速度快）" },
-      { "pkg": "eu.kanade.tachiyomi.extension.zh.zaimanhua", "label": "再漫画（原动漫之家系日漫）" },
-      { "pkg": "eu.kanade.tachiyomi.extension.zh.jisumanhua", "label": "极速漫画 1kkk（日漫/国漫）" },
-      { "pkg": "eu.kanade.tachiyomi.extension.zh.bilimanga", "label": "哔哩轻小说漫画（轻改日漫全）" },
-      { "pkg": "eu.kanade.tachiyomi.extension.zh.bilibilimanga", "label": "哔哩哔哩漫画（正版日漫/国漫）" },
-      { "pkg": "eu.kanade.tachiyomi.extension.zh.tencentcomics", "label": "腾讯动漫（国漫大站）" },
-      { "pkg": "eu.kanade.tachiyomi.extension.zh.kuaikanmanhua", "label": "快看漫画（国漫）" },
-      { "pkg": "eu.kanade.tachiyomi.extension.zh.guazimanhua", "label": "瓜子漫画（热门国漫/日漫）" },
-      { "pkg": "eu.kanade.tachiyomi.extension.zh.dumanwu", "label": "读漫屋（热门日漫/国漫）" },
-      { "pkg": "eu.kanade.tachiyomi.extension.zh.comicabc", "label": "无限动漫 8comic（老牌繁中日漫）" },
-      { "pkg": "eu.kanade.tachiyomi.extension.zh.dogemanga", "label": "漫画狗（繁中日漫）" },
-      { "pkg": "eu.kanade.tachiyomi.extension.zh.manhuadui", "label": "优酷漫画 YKMH（日漫/无修）" },
-      { "pkg": "eu.kanade.tachiyomi.extension.zh.guoman8", "label": "国漫吧（国漫全）" },
-      { "pkg": "eu.kanade.tachiyomi.extension.all.mangadex", "label": "MangaDex（多语言日漫汉化 API 源）" }
+    "日漫主力（暗黑青年漫全 + 追更快）": [
+      { "pkg": "eu.kanade.tachiyomi.extension.zh.dogemanga", "label": "漫画狗 DogeManga（5/5 必选全中，入间更新至第 468 话）" },
+      { "pkg": "eu.kanade.tachiyomi.extension.zh.kaobeimanhua", "label": "拷贝漫画 Copy Manga（5/5 必选全中，冷门暗黑日漫最全）" },
+      { "pkg": "eu.kanade.tachiyomi.extension.zh.komiic", "label": "Komiic（4/5 必选命中，繁中高清，入间第 468 话）" },
+      { "pkg": "eu.kanade.tachiyomi.extension.zh.mycomic", "label": "MyComic（繁中日漫大站备用，如遇 CF 盾可在 WebView 通过）" }
     ],
-    "同人与18+主力": [
+    "同人与18+顶流": [
       { "pkg": "eu.kanade.tachiyomi.extension.zh.picacomic", "label": "哔咔漫画（中文同人/本子主力）" },
       { "pkg": "eu.kanade.tachiyomi.extension.zh.jinmantiantang", "label": "禁漫天堂 JMComic（中文 18+ 主力）" },
-      { "pkg": "eu.kanade.tachiyomi.extension.zh.wnacg", "label": "绅士漫画 WNACG（汉化同人本子）" },
-      { "pkg": "eu.kanade.tachiyomi.extension.zh.yiqiqimanhua", "label": "177漫画（中文同人/18+）" },
-      { "pkg": "eu.kanade.tachiyomi.extension.zh.roumanwu", "label": "肉漫屋（综合 18+）" },
-      { "pkg": "eu.kanade.tachiyomi.extension.zh.hanime1", "label": "Hanime1（同人本子/里漫）" },
-      { "pkg": "eu.kanade.tachiyomi.extension.zh.hentaiclub", "label": "绅士会所（中文同人）" },
-      { "pkg": "eu.kanade.tachiyomi.extension.zh.hcomic", "label": "H-Comic（全彩中文 H 漫）" },
-      { "pkg": "eu.kanade.tachiyomi.extension.zh.jcomic", "label": "JComic（中文同人/18+）" },
-      { "pkg": "eu.kanade.tachiyomi.extension.zh.cartoon18", "label": "Cartoon18 色漫网（中文 18+）" },
-      { "pkg": "eu.kanade.tachiyomi.extension.zh.xipimanhua", "label": "嬉皮漫画（综合/18+）" }
+      { "pkg": "eu.kanade.tachiyomi.extension.zh.wnacg", "label": "绅士漫画 WNACG（汉化同人本子）" }
     ]
   }
 }
