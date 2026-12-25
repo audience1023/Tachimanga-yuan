@@ -1,0 +1,39 @@
+name: Sync Custom Keiyoushi Repo
+
+on:
+  schedule:
+    - cron: "15 2 * * *" # 每天北京时间 10:15 自动同步上游更新
+  workflow_dispatch:
+  push:
+    paths:
+      - "sources.json"
+      - "build_repo.py"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build filtered index.pb
+        run: python build_repo.py --check
+
+      - name: Commit updated index.pb if changed
+        run: |
+          if git diff --quiet index.pb SOURCES.md; then
+            echo "No upstream changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.pb SOURCES.md
+          git commit -m "chore: sync custom index.pb"
+          git push
