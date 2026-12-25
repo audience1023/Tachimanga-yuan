@@ -1,6 +1,6 @@
 # Custom CN Manga (Keiyoushi)
 
-- 最近生成时间：2026-12-25 12:15 UTC
+- 最近生成时间：2026-12-25 12:16 UTC
 - 包含插件数：7 个（上游：`https://github.com/keiyoushi/extensions/raw/repo/index.pb`）
 - 签名指纹（原样保留 Keiyoushi）：`9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2`
 
